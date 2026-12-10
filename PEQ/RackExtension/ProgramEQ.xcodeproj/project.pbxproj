@@ -1,0 +1,477 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXFileReference section */
+		0879743A17005D7200A6F303 /* display.lua */ = {isa = PBXFileReference; lastKnownFileType = text; path = display.lua; sourceTree = "<group>"; };
+		0879743B17008B7F00A6F303 /* texts.lua */ = {isa = PBXFileReference; lastKnownFileType = text; name = texts.lua; path = Resources/English/texts.lua; sourceTree = "<group>"; };
+		087F8532233D1A3700D1CBEF /* oversample.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = oversample.h; sourceTree = "<group>"; };
+		08A9411A2319D84B00980D7F /* dsp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = dsp.cpp; sourceTree = "<group>"; };
+		08A9411B2319D84B00980D7F /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		08A9411C2319D84B00980D7F /* debug.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = debug.cpp; sourceTree = "<group>"; };
+		08A9411F2319D84B00980D7F /* outputs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = outputs.h; sourceTree = "<group>"; };
+		08A941202319D84B00980D7F /* properties.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = properties.h; sourceTree = "<group>"; };
+		08A941212319D84B00980D7F /* dsp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dsp.h; sourceTree = "<group>"; };
+		08A941242319D84B00980D7F /* debug.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = debug.h; sourceTree = "<group>"; };
+		08A941252319D84B00980D7F /* simd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = simd.h; sourceTree = "<group>"; };
+		08A941262319D87600980D7F /* gaussian.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = gaussian.h; path = ../Simulation/gaussian.h; sourceTree = "<group>"; };
+		08A941272319D87600980D7F /* constants.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = constants.h; path = ../Simulation/constants.h; sourceTree = "<group>"; };
+		08A941282319D87600980D7F /* step.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = step.h; path = ../Simulation/step.h; sourceTree = "<group>"; };
+		08A941292319D87600980D7F /* init.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = init.h; path = ../Simulation/init.h; sourceTree = "<group>"; };
+		08A9412A2319D87600980D7F /* simulation.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = simulation.cpp; path = ../Simulation/simulation.cpp; sourceTree = "<group>"; };
+		08A9412B2319D87600980D7F /* simulation.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = simulation.hpp; path = ../Simulation/simulation.hpp; sourceTree = "<group>"; };
+		08DB716318AB823200ED42E2 /* Display_77.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Display_77.sg; sourceTree = "<group>"; };
+		08DB716418AB823200ED42E2 /* Knob_16.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Knob_16.sg; sourceTree = "<group>"; };
+		08DB716518AB824400ED42E2 /* materials_Knob_16.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Knob_16.library; sourceTree = "<group>"; };
+		101C9B3714C877E1000DCA37 /* Jukebox.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Jukebox.h; sourceTree = "<group>"; };
+		101C9B3814C877E1000DCA37 /* JukeboxTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JukeboxTypes.h; sourceTree = "<group>"; };
+		101C9C6A14C877E1000DCA37 /* JukeboxABI.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = JukeboxABI.cpp; sourceTree = "<group>"; };
+		101C9C6B14C877E1000DCA37 /* JukeboxABI.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JukeboxABI.h; sourceTree = "<group>"; };
+		2F8D47161472B605001A9E8E /* info.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = info.lua; sourceTree = "<group>"; };
+		2F8D47181472B605001A9E8E /* motherboard_def.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = motherboard_def.lua; sourceTree = "<group>"; };
+		2F8D47191472B605001A9E8E /* realtime_controller.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = realtime_controller.lua; sourceTree = "<group>"; };
+		55C5FCF9183A77CA00C1EAF8 /* gui.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = gui.lua; path = GUI/Output/gui.lua; sourceTree = "<group>"; };
+		55C5FCFF183B9B9D00C1EAF8 /* hdgui.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = hdgui.lua; sourceTree = "<group>"; };
+		55C5FD01183B9B9D00C1EAF8 /* back.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = back.sg; sourceTree = "<group>"; };
+		55C5FD02183B9B9D00C1EAF8 /* back_folded.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = back_folded.sg; sourceTree = "<group>"; };
+		55C5FD03183B9B9D00C1EAF8 /* Cable_Origin.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Cable_Origin.sg; sourceTree = "<group>"; };
+		55C5FD07183B9B9D00C1EAF8 /* front.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = front.sg; sourceTree = "<group>"; };
+		55C5FD08183B9B9D00C1EAF8 /* front_folded.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = front_folded.sg; sourceTree = "<group>"; };
+		55C5FD0A183B9B9D00C1EAF8 /* Panel_Back_4U.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Panel_Back_4U.sg; sourceTree = "<group>"; };
+		55C5FD0B183B9B9D00C1EAF8 /* Panel_Back_Folded.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Panel_Back_Folded.sg; sourceTree = "<group>"; };
+		55C5FD0C183B9B9D00C1EAF8 /* Panel_Front_4U.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Panel_Front_4U.sg; sourceTree = "<group>"; };
+		55C5FD0D183B9B9D00C1EAF8 /* Panel_Front_Folded.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Panel_Front_Folded.sg; sourceTree = "<group>"; };
+		55C5FD0E183B9B9D00C1EAF8 /* Placeholder.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Placeholder.sg; sourceTree = "<group>"; };
+		55C5FD0F183B9B9D00C1EAF8 /* Screw_01.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Screw_01.sg; sourceTree = "<group>"; };
+		55C5FD10183B9B9D00C1EAF8 /* Tape_Horizontal.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Tape_Horizontal.sg; sourceTree = "<group>"; };
+		55C5FD11183B9B9D00C1EAF8 /* Tape_Vertical.sg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Tape_Vertical.sg; sourceTree = "<group>"; };
+		55C5FD13183B9B9D00C1EAF8 /* materials_Cable_Origin.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Cable_Origin.library; sourceTree = "<group>"; };
+		55C5FD17183B9B9D00C1EAF8 /* materials_Panel_Back_4U.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Panel_Back_4U.library; sourceTree = "<group>"; };
+		55C5FD18183B9B9D00C1EAF8 /* materials_Panel_Back_Folded.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Panel_Back_Folded.library; sourceTree = "<group>"; };
+		55C5FD19183B9B9D00C1EAF8 /* materials_Panel_Brushed_Metal_01_Front_Folded.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Panel_Brushed_Metal_01_Front_Folded.library; sourceTree = "<group>"; };
+		55C5FD1A183B9B9D00C1EAF8 /* materials_Panel_Front_Brushed_Metal_01_4U.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Panel_Front_Brushed_Metal_01_4U.library; sourceTree = "<group>"; };
+		55C5FD1D183B9B9D00C1EAF8 /* materials_Placeholder.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Placeholder.library; sourceTree = "<group>"; };
+		55C5FD1E183B9B9D00C1EAF8 /* materials_Screw_01.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Screw_01.library; sourceTree = "<group>"; };
+		55C5FD1F183B9B9D00C1EAF8 /* materials_Tape_Horizontal.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Tape_Horizontal.library; sourceTree = "<group>"; };
+		55C5FD20183B9B9D00C1EAF8 /* materials_Tape_Vertical.library */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = materials_Tape_Vertical.library; sourceTree = "<group>"; };
+		55C5FD21183B9C0000C1EAF8 /* materials_Display_77.library */ = {isa = PBXFileReference; lastKnownFileType = text; path = materials_Display_77.library; sourceTree = "<group>"; };
+		91ED40C615406F6C000B9DE4 /* build.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = build.py; sourceTree = "<group>"; };
+		91ED40C715406F6C000B9DE4 /* buildconfig.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = buildconfig.py; sourceTree = "<group>"; };
+		A85ADA781534667E004CEECA /* build45.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = build45.py; sourceTree = "<group>"; };
+		F74F0166159DFD71000245A5 /* README.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		08FB7794FE84155DC02AAC07 /* SimpleEffect */ = {
+			isa = PBXGroup;
+			children = (
+				F74F0166159DFD71000245A5 /* README.txt */,
+				A85ADA781534667E004CEECA /* build45.py */,
+				101C9B3514C877E1000DCA37 /* JukeboxSDK */,
+				91ED4241154DCC05000B9DE4 /* GUI */,
+				101C9CAD14C882C8000DCA37 /* Scripts */,
+				10CA2BD215ADC4B300EFBA75 /* Source */,
+			);
+			name = SimpleEffect;
+			sourceTree = "<group>";
+		};
+		101C9B3514C877E1000DCA37 /* JukeboxSDK */ = {
+			isa = PBXGroup;
+			children = (
+				101C9B3614C877E1000DCA37 /* API */,
+				101C9C5F14C877E1000DCA37 /* Tools */,
+			);
+			name = JukeboxSDK;
+			path = ../..;
+			sourceTree = SOURCE_ROOT;
+		};
+		101C9B3614C877E1000DCA37 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				101C9B3714C877E1000DCA37 /* Jukebox.h */,
+				101C9B3814C877E1000DCA37 /* JukeboxTypes.h */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		101C9C5F14C877E1000DCA37 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				101C9C6014C877E1000DCA37 /* Build */,
+				101C9C6714C877E1000DCA37 /* Libs */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		101C9C6014C877E1000DCA37 /* Build */ = {
+			isa = PBXGroup;
+			children = (
+				91ED40C615406F6C000B9DE4 /* build.py */,
+				91ED40C715406F6C000B9DE4 /* buildconfig.py */,
+			);
+			path = Build;
+			sourceTree = "<group>";
+		};
+		101C9C6714C877E1000DCA37 /* Libs */ = {
+			isa = PBXGroup;
+			children = (
+				101C9C6814C877E1000DCA37 /* Jukebox */,
+			);
+			path = Libs;
+			sourceTree = "<group>";
+		};
+		101C9C6814C877E1000DCA37 /* Jukebox */ = {
+			isa = PBXGroup;
+			children = (
+				101C9C6914C877E1000DCA37 /* ShimABI */,
+			);
+			path = Jukebox;
+			sourceTree = "<group>";
+		};
+		101C9C6914C877E1000DCA37 /* ShimABI */ = {
+			isa = PBXGroup;
+			children = (
+				101C9C6A14C877E1000DCA37 /* JukeboxABI.cpp */,
+				101C9C6B14C877E1000DCA37 /* JukeboxABI.h */,
+			);
+			path = ShimABI;
+			sourceTree = "<group>";
+		};
+		101C9CAD14C882C8000DCA37 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				0879743B17008B7F00A6F303 /* texts.lua */,
+				0879743A17005D7200A6F303 /* display.lua */,
+				2F8D47161472B605001A9E8E /* info.lua */,
+				2F8D47181472B605001A9E8E /* motherboard_def.lua */,
+				2F8D47191472B605001A9E8E /* realtime_controller.lua */,
+			);
+			name = Scripts;
+			sourceTree = "<group>";
+		};
+		10CA2BD215ADC4B300EFBA75 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				08A941242319D84B00980D7F /* debug.h */,
+				08A9411C2319D84B00980D7F /* debug.cpp */,
+				08A941212319D84B00980D7F /* dsp.h */,
+				08A9411A2319D84B00980D7F /* dsp.cpp */,
+				08A9411B2319D84B00980D7F /* main.cpp */,
+				08A9411F2319D84B00980D7F /* outputs.h */,
+				08A941202319D84B00980D7F /* properties.h */,
+				08A941252319D84B00980D7F /* simd.h */,
+				08A941272319D87600980D7F /* constants.h */,
+				08A941262319D87600980D7F /* gaussian.h */,
+				08A941292319D87600980D7F /* init.h */,
+				08A9412B2319D87600980D7F /* simulation.hpp */,
+				08A9412A2319D87600980D7F /* simulation.cpp */,
+				08A941282319D87600980D7F /* step.h */,
+				087F8532233D1A3700D1CBEF /* oversample.h */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		55C5FCFE183B9B9D00C1EAF8 /* scripts */ = {
+			isa = PBXGroup;
+			children = (
+				55C5FCFF183B9B9D00C1EAF8 /* hdgui.lua */,
+			);
+			name = scripts;
+			path = GUI/resources/scripts;
+			sourceTree = "<group>";
+		};
+		55C5FD00183B9B9D00C1EAF8 /* scenegraphs */ = {
+			isa = PBXGroup;
+			children = (
+				08DB716318AB823200ED42E2 /* Display_77.sg */,
+				08DB716418AB823200ED42E2 /* Knob_16.sg */,
+				55C5FD01183B9B9D00C1EAF8 /* back.sg */,
+				55C5FD02183B9B9D00C1EAF8 /* back_folded.sg */,
+				55C5FD03183B9B9D00C1EAF8 /* Cable_Origin.sg */,
+				55C5FD07183B9B9D00C1EAF8 /* front.sg */,
+				55C5FD08183B9B9D00C1EAF8 /* front_folded.sg */,
+				55C5FD0A183B9B9D00C1EAF8 /* Panel_Back_4U.sg */,
+				55C5FD0B183B9B9D00C1EAF8 /* Panel_Back_Folded.sg */,
+				55C5FD0C183B9B9D00C1EAF8 /* Panel_Front_4U.sg */,
+				55C5FD0D183B9B9D00C1EAF8 /* Panel_Front_Folded.sg */,
+				55C5FD0E183B9B9D00C1EAF8 /* Placeholder.sg */,
+				55C5FD0F183B9B9D00C1EAF8 /* Screw_01.sg */,
+				55C5FD10183B9B9D00C1EAF8 /* Tape_Horizontal.sg */,
+				55C5FD11183B9B9D00C1EAF8 /* Tape_Vertical.sg */,
+			);
+			name = scenegraphs;
+			path = GUI/resources/scenegraphs;
+			sourceTree = "<group>";
+		};
+		55C5FD12183B9B9D00C1EAF8 /* materials */ = {
+			isa = PBXGroup;
+			children = (
+				08DB716518AB824400ED42E2 /* materials_Knob_16.library */,
+				55C5FD13183B9B9D00C1EAF8 /* materials_Cable_Origin.library */,
+				55C5FD21183B9C0000C1EAF8 /* materials_Display_77.library */,
+				55C5FD17183B9B9D00C1EAF8 /* materials_Panel_Back_4U.library */,
+				55C5FD18183B9B9D00C1EAF8 /* materials_Panel_Back_Folded.library */,
+				55C5FD19183B9B9D00C1EAF8 /* materials_Panel_Brushed_Metal_01_Front_Folded.library */,
+				55C5FD1A183B9B9D00C1EAF8 /* materials_Panel_Front_Brushed_Metal_01_4U.library */,
+				55C5FD1D183B9B9D00C1EAF8 /* materials_Placeholder.library */,
+				55C5FD1E183B9B9D00C1EAF8 /* materials_Screw_01.library */,
+				55C5FD1F183B9B9D00C1EAF8 /* materials_Tape_Horizontal.library */,
+				55C5FD20183B9B9D00C1EAF8 /* materials_Tape_Vertical.library */,
+			);
+			name = materials;
+			path = GUI/resources/materials;
+			sourceTree = "<group>";
+		};
+		91ED4241154DCC05000B9DE4 /* GUI */ = {
+			isa = PBXGroup;
+			children = (
+				55C5FCFE183B9B9D00C1EAF8 /* scripts */,
+				55C5FD00183B9B9D00C1EAF8 /* scenegraphs */,
+				55C5FD12183B9B9D00C1EAF8 /* materials */,
+				55C5FCF9183A77CA00C1EAF8 /* gui.lua */,
+			);
+			name = GUI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXLegacyTarget section */
+		2F31A4941472B78200D773AA /* Local 45 */ = {
+			isa = PBXLegacyTarget;
+			buildArgumentsString = "build45.py local45 $CONFIGURATION";
+			buildConfigurationList = 2F31A4951472B78200D773AA /* Build configuration list for PBXLegacyTarget "Local 45" */;
+			buildPhases = (
+			);
+			buildToolPath = /usr/bin/python;
+			buildWorkingDirectory = "";
+			dependencies = (
+			);
+			name = "Local 45";
+			passBuildSettingsInEnvironment = 0;
+			productName = SimpleEffect;
+		};
+		D28A88AD04BDD90700651E21 /* Universal 45 */ = {
+			isa = PBXLegacyTarget;
+			buildArgumentsString = "build45.py universal45";
+			buildConfigurationList = 1DEB918F08733D9F0010E9CD /* Build configuration list for PBXLegacyTarget "Universal 45" */;
+			buildPhases = (
+			);
+			buildToolPath = /usr/bin/python;
+			buildWorkingDirectory = "";
+			dependencies = (
+			);
+			name = "Universal 45";
+			passBuildSettingsInEnvironment = 0;
+			productName = SimpleEffect;
+		};
+/* End PBXLegacyTarget section */
+
+/* Begin PBXProject section */
+		08FB7793FE84155DC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1030;
+			};
+			buildConfigurationList = 1DEB919308733D9F0010E9CD /* Build configuration list for PBXProject "ProgramEQ" */;
+			compatibilityVersion = "Xcode 3.1";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+			);
+			mainGroup = 08FB7794FE84155DC02AAC07 /* SimpleEffect */;
+			productRefGroup = 08FB7794FE84155DC02AAC07 /* SimpleEffect */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D28A88AD04BDD90700651E21 /* Universal 45 */,
+				2F31A4941472B78200D773AA /* Local 45 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB919008733D9F0010E9CD /* Debugging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Debugging;
+		};
+		1DEB919108733D9F0010E9CD /* Testing */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Testing;
+		};
+		1DEB919408733D9F0010E9CD /* Debugging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debugging;
+		};
+		1DEB919508733D9F0010E9CD /* Testing */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Testing;
+		};
+		2F31A48F1472B72400D773AA /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Deployment;
+		};
+		2F31A4901472B72400D773AA /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Deployment;
+		};
+		2F31A4961472B78200D773AA /* Debugging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Debugging;
+		};
+		2F31A4971472B78200D773AA /* Testing */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Testing;
+		};
+		2F31A4981472B78200D773AA /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+			};
+			name = Deployment;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB918F08733D9F0010E9CD /* Build configuration list for PBXLegacyTarget "Universal 45" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB919008733D9F0010E9CD /* Debugging */,
+				1DEB919108733D9F0010E9CD /* Testing */,
+				2F31A4901472B72400D773AA /* Deployment */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debugging;
+		};
+		1DEB919308733D9F0010E9CD /* Build configuration list for PBXProject "ProgramEQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB919408733D9F0010E9CD /* Debugging */,
+				1DEB919508733D9F0010E9CD /* Testing */,
+				2F31A48F1472B72400D773AA /* Deployment */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debugging;
+		};
+		2F31A4951472B78200D773AA /* Build configuration list for PBXLegacyTarget "Local 45" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F31A4961472B78200D773AA /* Debugging */,
+				2F31A4971472B78200D773AA /* Testing */,
+				2F31A4981472B78200D773AA /* Deployment */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debugging;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 08FB7793FE84155DC02AAC07 /* Project object */;
+}
